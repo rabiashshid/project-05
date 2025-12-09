@@ -1,0 +1,30 @@
+body{
+    background-color: blue;
+}
+.container input{
+           height: 300%;
+           width: 50%;
+           padding-bottom: 20px;
+}
+.Registration-form{
+    border: 45px;
+    text-align: center;
+    border-top: 10px;
+    background-color: white;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 45px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    border-radius: 5px;
+}
+button{
+     background-color: rgb(0, 106, 255);
+     padding-left: 100px;
+     padding-right: 100px;
+     border-radius: 10px;
+}
+button:hover{
+          background-color: brown;
+          border:5px groove aquamarine;
+}
